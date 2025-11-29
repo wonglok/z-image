@@ -21,6 +21,8 @@
         "chain": true,
         "input": null,
         "message": [
+            "pip install -U diffusers transformers accelerate",
+            "pip install git+https://github.com/huggingface/diffusers",
           "uv pip install -r requirements.txt"
         ]
       }

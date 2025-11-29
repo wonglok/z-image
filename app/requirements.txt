@@ -1,1 +1,7 @@
+torch
 gradio
+slugify
+diffusers
+transformers
+accelerate
+# diffusers@git+https://github.com/huggingface/diffusers
